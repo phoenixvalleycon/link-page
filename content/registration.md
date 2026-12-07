@@ -22,17 +22,17 @@ hotelCard:
   url: "https://www.hilton.com/en/attend-my-event/phxpves-con-1c7bbde5-023a-46ec-820b-0d32f9b437d8/"
   
 tiers:
-  - name: "Attendee (Early Bird)"
-    price: 56
+  - name: "Attendee"
+    price: 76
     icon: "fas fa-ticket"
-    description: "Get full three-day convention admission plus convention literature at a special early bird rate. Your support matters in our first year. Pricing is limited to the first 30 registrations and available through 11/30/2026 at 11:59pm"
-  - name: "Sponsor (Early Bird)"
-    price: 101
+    description: "Get full three-day convention admission plus convention literature. Your support matters in our first year."
+  - name: "Sponsor"
+    price: 126
     icon: "fas fa-handshake"
-    description: "You will be helping us even more with your increased generosity at Sponsor level. Early bird pricing extended to the first 20 registrations (Offer available until 11/30/2026 11:59pm)."
-  - name: "Super Sponsor (Early Bird)"
-    price: 251
+    description: "You will be helping us even more with your increased generosity at Sponsor level."
+  - name: "Super Sponsor"
+    price: 276
     icon: "fas fa-star"
     featured: true
-    description: "As a Super Sponsor, you are among the most generous of our attendees. You will be helping us make this whole thing possible, and we will be forever grateful. Early bird pricing extended to the first 10 registrations (Offer available until 11/30/2026 11:59pm)."
+    description: "As a Super Sponsor, you are among the most generous of our attendees. You will be helping us make this whole thing possible, and we will be forever grateful."
 ---
