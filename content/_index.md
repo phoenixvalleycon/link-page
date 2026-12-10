@@ -28,13 +28,13 @@ links:
     icon: "fas fa-ticket"
     featured: true
 #...	
-  - href: "https://docs.google.com/forms/d/1jgdsDaHTh15mz5zdIsjFDFpVYmMMgxokenRvS-bX6-k/edit"
+  - href: "https://docs.google.com/forms/d/1jgdsDaHTh15mz5zdIsjFDFpVYmMMgxokenRvS-bX6-k/viewform"
     icon: "fa-solid fa-crown"
     title: "Guest of Honor Nominations"
     featured: true
     description: "Nominate your favorite creator to be a Phoenix Valley Con Guest of Honor!"
 #...
-  - href: "https://docs.google.com/forms/d/1ARiUZK2zYGjzwAX_GKhYEs7Wd3GLbjGiMiZGmQguQQ8/edit"
+  - href: "https://docs.google.com/forms/d/1ARiUZK2zYGjzwAX_GKhYEs7Wd3GLbjGiMiZGmQguQQ8/viewform"
     icon: "fa-solid fa-microphone"
     title: "Panel Submissions"
     featured: true
