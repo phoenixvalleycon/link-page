@@ -3,24 +3,21 @@ title: "Phoenix Valley Con Registration"
 type: "registration"
 url: "/registration/"
 description: "Phoenix Valley Con Registration"
-profileImage: "images/A_PVCLogo_v2.webp"
-bannerImage: "images/PVC_Banner.jpg"   # <- put your banner file in static/images/
+profileImage: "images/A_PVCLogo_v4.png"   # in assets/images (resized automatically)
+bannerImage: "images/MainWebsiteBanner.png"      # in static/images
 name: "Phoenix Valley Con"
 dates: "August 6 - 8, 2027"
 venue: "Embassy Suites by Hilton Phoenix Scottsdale"
 notice: "This is an 18+ event. Valid ID will be required."
-registrationURL: "https://reg.phoenixvalleycon.com"   # <- replace with your registration URL
+registrationURL: "https://reg.phoenixvalleycon.com"
 registerCard:
   icon: "fas fa-ticket"
   title: "Register Now"
   description: "Choose your tier on our registration page"
-  
-hotelCard:
-  icon: "fas fa-hotel"
-  title: "Hotel Booking"
-  description: "Reserve your room at Embassy Suites by Hilton Phoenix Scottsdale"
-  url: "https://www.hilton.com/en/attend-my-event/phxpves-con-1c7bbde5-023a-46ec-820b-0d32f9b437d8/"
-  
+
+sideImage: "images/Waila_Badge_Halloween.png"   # shown to the right of Register Now (in assets/images, resized automatically)
+sideImageAlt: "Waila the phoenix mascot in a Halloween cape, holding a Phoenix Valley Con attendee badge and a pumpkin candy bucket"
+
 tiers:
   - name: "Attendee"
     price: 76

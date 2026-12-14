@@ -1,0 +1,78 @@
+<header class="kawaii-header">
+    <nav class="kawaii-nav">
+        <div class="kawaii-nav-brand">
+            <a href="{{ .Site.BaseURL }}" class="kawaii-logo">
+                {{ with .Site.Params.logo }}
+                {{/* Logo from assets/ is resized automatically; otherwise use the file from static/ as-is */}}
+                {{ with resources.Get . }}
+                {{ $img := .Resize "x160 webp" }}
+                <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ site.Title }}" class="kawaii-logo-img">
+                {{ else }}
+                <img src="{{ . | relURL }}" alt="{{ site.Title }}" class="kawaii-logo-img">
+                {{ end }}
+                {{ else }}
+                <span class="kawaii-logo-text">{{ .Site.Title | default "Kawaii" }}</span>
+                {{ end }}
+            </a>
+        </div>
+        
+        <div class="kawaii-nav-menu" id="kawaii-nav-menu">
+            {{ range .Site.Menus.main }}
+            {{ if .HasChildren }}
+            {{/* Menu item with a dropdown (e.g. Get Involved) */}}
+            <div class="kawaii-nav-dropdown">
+                <a href="{{ .URL | relURL }}" class="kawaii-nav-link kawaii-nav-parent kawaii-nav-{{ .Name | urlize }} {{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}kawaii-nav-active{{ end }}" aria-haspopup="true">
+                    {{ .Name }}
+                    <svg class="kawaii-nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </a>
+                <div class="kawaii-nav-submenu">
+                    {{ range .Children }}
+                    <a href="{{ .URL | relURL }}" class="kawaii-nav-sublink {{ if $.IsMenuCurrent "main" . }}kawaii-nav-active{{ end }}">{{ .Name }}</a>
+                    {{ end }}
+                </div>
+            </div>
+            {{ else }}
+            <a href="{{ .URL | relURL }}" class="kawaii-nav-link kawaii-nav-{{ .Name | urlize }} {{ if $.IsMenuCurrent "main" . }}kawaii-nav-active{{ end }}">
+                {{ .Name }}
+            </a>
+            {{ end }}
+            {{ end }}
+            
+            {{ if not .Site.Menus.main }}
+            <a href="{{ "" | relURL }}" class="kawaii-nav-link {{ if .IsHome }}kawaii-nav-active{{ end }}">Home</a>
+            <a href="{{ "posts/" | relURL }}" class="kawaii-nav-link {{ if eq .Section "posts" }}kawaii-nav-active{{ end }}">Posts</a>
+            <a href="{{ "about/" | relURL }}" class="kawaii-nav-link {{ if eq .Title "About" }}kawaii-nav-active{{ end }}">About</a>
+            {{ end }}
+
+            {{/* Phone-only copy of the social icons, shown inside the open menu */}}
+            {{ if .Site.Params.social }}
+            <div class="kawaii-nav-social kawaii-social-links">
+                {{ partial "social-links.html" . }}
+            </div>
+            {{ end }}
+        </div>
+        
+        <div class="kawaii-nav-extras">
+            {{ if .Site.Params.social }}
+            <div class="kawaii-header-social kawaii-social-links">
+                {{ partial "social-links.html" . }}
+            </div>
+            {{ end }}
+
+            {{ if .Site.Params.search }}
+            <button class="kawaii-search-toggle" aria-label="Toggle search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35"></path>
+                </svg>
+            </button>
+            {{ end }}
+
+            <button class="kawaii-mobile-toggle" aria-label="Toggle mobile menu">
+                <span class="kawaii-hamburger"></span>
+                <span class="kawaii-hamburger"></span>
+                <span class="kawaii-hamburger"></span>
+            </button>
+        </div>
+    </nav>
+</header>

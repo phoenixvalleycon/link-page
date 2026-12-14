@@ -1,0 +1,9 @@
+{{- /* Opening / closing dates for an application.
+       Usage: {{ partial "pvc-app-dates.html" (dict "dates" .Params.applicationDates "compact" false) }} */ -}}
+{{ with .dates }}
+<div class="pvc-app-dates{{ if $.compact }} is-compact{{ end }}">
+    {{ with .status }}<span class="pvc-app-date is-status"><i class="fas fa-circle-check" aria-hidden="true"></i> <strong>{{ . }}</strong></span>{{ end }}
+    {{ with .opening }}<span class="pvc-app-date is-open"><i class="fas fa-calendar-check" aria-hidden="true"></i> <strong>Opening:</strong> {{ . }}</span>{{ end }}
+    {{ with .closing }}<span class="pvc-app-date is-close"><i class="fas fa-calendar-xmark" aria-hidden="true"></i> <strong>Closing:</strong> {{ . }}</span>{{ end }}
+</div>
+{{ end }}
