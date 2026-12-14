@@ -1318,3 +1318,12 @@ body:has(.pvc-reg) {
     margin-left: -1rem;
   }
 }
+
+/* Notice badge under the date/venue (Registration 18+, Hotel 21+): solid enough to read over the banner */
+.pvc-reg-hero .pvc-reg-notice {
+  background: rgba(10, 14, 26, 0.85);
+}
+
+.pvc-hotel-page .pvc-reg-hero .pvc-reg-notice {
+  margin-top: 0.75rem;
+}
