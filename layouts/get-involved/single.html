@@ -1,0 +1,54 @@
+{{ define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+<div class="pvc-reg pvc-compact">
+    {{ partial "pvc-page-hero.html" . }}
+
+    {{ with .Description }}<p class="pvc-compact-lead">{{ . }}</p>{{ end }}
+
+    {{ partial "pvc-app-dates.html" (dict "dates" .Params.applicationDates "compact" false) }}
+
+    {{ with .Params.submissionButton }}
+    <div class="pvc-submit-wrap">
+        {{ if .url }}
+        <a href="{{ .url }}" target="_blank" rel="noopener" class="kawaii-btn kawaii-btn-primary kawaii-hero-register pvc-submit-btn">
+            <i class="{{ .icon | default $.Params.icon }}" aria-hidden="true"></i>
+            <span>{{ .text }}</span>
+            <span class="kawaii-hero-register-arrow" aria-hidden="true">→</span>
+        </a>
+        {{ else }}
+        <span class="kawaii-btn kawaii-btn-primary kawaii-hero-register pvc-submit-btn is-soon" aria-disabled="true">
+            <i class="{{ .icon | default $.Params.icon }}" aria-hidden="true"></i>
+            <span>{{ .text }}</span>
+            <small>Opening Soon</small>
+        </span>
+        {{ end }}
+    </div>
+    {{ end }}
+
+    <section class="pvc-reg-body pvc-compact-intro kawaii-content">{{ .Content }}</section>
+
+    {{- /* Optional big picture under the page text (featureImage in front matter, file in assets/images) */ -}}
+    {{ with .Params.featureImage }}
+      {{ with resources.Get . }}
+        {{ $big := .Resize "1800x webp" }}
+        {{ $small := .Resize "900x webp" }}
+        <figure class="pvc-feature-image">
+            <img src="{{ $big.RelPermalink }}"
+                 srcset="{{ $small.RelPermalink }} 900w, {{ $big.RelPermalink }} 1800w"
+                 sizes="(max-width: 1100px) 100vw, 1100px"
+                 width="{{ $big.Width }}" height="{{ $big.Height }}"
+                 alt="{{ $.Params.featureImageAlt | default $.Title }}" loading="lazy">
+        </figure>
+      {{ end }}
+    {{ end }}
+
+    {{ partial "pvc-menu-siblings.html" (dict "id" "get-involved" "page" .) }}
+
+    {{ with .Params.docVersion }}
+    <p class="pvc-doc-version">
+        {{ .name }} version {{ .version }}{{ with .date }} &middot; Last updated {{ time.Format "January 2, 2006" . }}{{ end }}
+    </p>
+    {{ end }}
+</div>
+{{ end }}
