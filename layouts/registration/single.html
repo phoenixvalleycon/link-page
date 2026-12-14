@@ -51,6 +51,14 @@
                 <h3 class="pvc-reg-tier-name">{{ .name }}</h3>
                 <p class="pvc-reg-tier-price">${{ .price }}</p>
                 <p class="pvc-reg-tier-desc">{{ .description }}</p>
+                {{ $intro := .perksIntro }}
+                {{ with .perks }}
+                <ul class="pvc-reg-tier-perks">
+                    {{ with $intro }}<li class="pvc-reg-tier-intro">{{ . }}</li>{{ end }}
+                    {{ range . }}<li><i class="fas fa-check" aria-hidden="true"></i><span>{{ . }}</span></li>
+                    {{ end }}
+                </ul>
+                {{ end }}
                 <a class="kawaii-btn {{ if .featured }}kawaii-btn-primary{{ else }}kawaii-btn-secondary{{ end }} pvc-reg-tier-btn" href="{{ $regURL }}" target="_blank" rel="noopener">Register as {{ .name }}</a>
             </div>
             {{ end }}
