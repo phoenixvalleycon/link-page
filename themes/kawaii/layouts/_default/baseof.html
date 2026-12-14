@@ -14,6 +14,7 @@
     
     <meta name="description" content="{{ .Description | default .Site.Params.description }}">
     <meta name="author" content="{{ .Site.Params.author }}">
+    {{ partial "pvc-social-meta.html" . }}
     
     {{ if .Site.Params.favicon }}
     <link rel="icon" href="{{ .Site.Params.favicon | relURL }}">
