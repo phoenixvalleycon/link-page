@@ -20,7 +20,6 @@ Phoenix Valley Con ("PVC", "we", "us") is run by our parent company, Cactus Dog.
 
 - This website does **not** use advertising, tracking cookies, or analytics tools, and it does not ask you to create an account.
 - Like almost every website, the company that hosts our site may automatically keep basic technical logs (such as your IP address, browser type, the pages you visit, and the time of your visit) to keep the site secure and working. We do not use these logs to identify you.
-- The site's search box works entirely inside your browser. Your searches are not sent to us.
 
 </div>
 </details>
@@ -87,7 +86,7 @@ We use the information we collect to:
 - With the service providers that help us run the convention (such as our registration platform, payment processor, and form and email providers), only as needed for them to provide their service
 - With the hotel or venue when needed for safety, security, or event operations
 - With law enforcement or other authorities when required by law, or when needed to protect the safety of our attendees, staff, or the public
-- If you give us permission to
+- If you give Phoenix Valley Con permission to share.
 
 </div>
 </details>
