@@ -9,7 +9,7 @@ bannerImage: "images/MainWebsiteBanner.png"      # in static/images
 name: "Phoenix Valley Con"
 dates: "August 6 - 8, 2027"
 venue: "Embassy Suites by Hilton Phoenix Scottsdale"
-notice: "You must be 21 or older to check in to the hotel."
+notice: "You must be 21 or older to check in to the hotel as per hotel polices."
 
 bookingCard:
   icon: "fas fa-hotel"
