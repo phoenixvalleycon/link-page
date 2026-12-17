@@ -1,0 +1,65 @@
+{{ define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+<div class="pvc-reg pvc-hotel-page">
+    {{ partial "pvc-page-hero.html" . }}
+
+    {{ with .Params.bookingCard }}
+    <section class="pvc-reg-actions">
+        <a class="pvc-reg-action pvc-hotel-action" href="{{ .url }}" target="_blank" rel="noopener">
+            <i class="{{ .icon }}" aria-hidden="true"></i>
+            <span class="pvc-reg-action-title">{{ .title }}</span>
+            <span class="pvc-reg-action-desc">{{ .description }}</span>
+            <span class="kawaii-btn kawaii-btn-primary kawaii-hero-register kawaii-hero-hotel pvc-hotel-main-btn">
+                <svg class="kawaii-hero-register-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M2 5a1 1 0 0 1 2 0v8h7V8a1 1 0 0 1 1-1h6a4 4 0 0 1 4 4v8a1 1 0 0 1-2 0v-2H4v2a1 1 0 0 1-2 0V5Zm5.5 1.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"/></svg>
+                <span>{{ .button | default "Book Your Room" }}</span>
+                <span class="kawaii-hero-register-arrow" aria-hidden="true">→</span>
+            </span>
+        </a>
+    </section>
+    {{ end }}
+
+    {{/* Room rates, deadline, parking and address (roomDetails in content/hotel.md) */}}
+    {{ with .Params.roomDetails }}
+    <section class="pvc-room-details">
+        <h2>{{ .title }}</h2>
+        {{ with $.Params.venue }}<p class="pvc-room-venue"><i class="fas fa-hotel" aria-hidden="true"></i> {{ . }}</p>{{ end }}
+        <ul class="pvc-room-rates">
+            {{ range .rates }}
+            <li><strong>{{ .price }}</strong><span>{{ .guests }}</span></li>
+            {{ end }}
+        </ul>
+        {{ with .ratesNote }}<p class="pvc-room-note">{{ . }}</p>{{ end }}
+        <dl class="pvc-room-facts">
+            {{ range .facts }}
+            <div>
+                <dt><i class="{{ .icon }}" aria-hidden="true"></i> {{ .label }}</dt>
+                <dd>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .text }}</a>{{ else }}{{ .text }}{{ end }}</dd>
+            </div>
+            {{ end }}
+        </dl>
+    </section>
+    {{ end }}
+
+    {{/* Page text (the perk badges) sits right under the booking card */}}
+    {{ with .Content }}
+    <section class="pvc-reg-body pvc-hotel-body kawaii-content">{{ . }}</section>
+    {{ end }}
+
+    {{ with .Params.hotelImage }}
+    {{ $src := "" }}{{ $w := 0 }}{{ $h := 0 }}
+    {{ with resources.Get . }}
+      {{ $img := .Resize "1200x webp q80" }}
+      {{ $src = $img.RelPermalink }}{{ $w = $img.Width }}{{ $h = $img.Height }}
+    {{ else }}
+      {{ $src = relURL . }}
+    {{ end }}
+    <figure class="pvc-hotel-photo">
+        <img src="{{ $src }}"{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} alt="{{ $.Params.hotelImageAlt | default $.Params.venue }}" loading="lazy">
+        {{ with $.Params.venue }}<figcaption>{{ with $.Params.hotelGalleryURL }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.venue }} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{{ else }}{{ . }}{{ end }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+
+    {{ partial "pvc-menu-siblings.html" (dict "id" "attending" "page" .) }}
+</div>
+{{ end }}
