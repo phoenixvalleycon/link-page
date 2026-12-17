@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "packages": {
+    "hugo": "0.172.3"
+  },
+  "steps": {
+    "build": {
+      "commands": ["hugo"]
+    }
+  }
+}
