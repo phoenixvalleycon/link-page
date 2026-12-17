@@ -23,27 +23,13 @@ tiers:
     price: 76
     icon: "fas fa-ticket"
     description: "Get full three-day convention admission plus convention literature. Your support matters in our first year."
-    perks:
-      - "Admission to all three days of the convention"
-      - "Convention literature"
   - name: "Sponsor"
     price: 126
     icon: "fas fa-handshake"
     description: "You will be helping us even more with your increased generosity at Sponsor level."
-    perksIntro: "Everything in Attendee, plus:"
-    perks:
-      - "Early admission to events"
-      - "Convention t-shirt"
-      - "Special themed gift"
-      - "Your name in the sponsor credits"
   - name: "Super Sponsor"
     price: 276
     icon: "fas fa-star"
     featured: true
     description: "As a Super Sponsor, you are among the most generous of our attendees. You will be helping us make this whole thing possible, and we will be forever grateful."
-    perksIntro: "Everything in Sponsor, plus:"
-    perks:
-      - "Super Sponsor dinner"
-      - "Your name in the super sponsor credits"
-      - "A crisp high-five from the staff member of your choice (limit 1 per day)"
 ---

@@ -1,4 +1,4 @@
-baseURL = 'https://phoenixvalleycon.com/'
+baseURL = 'https://example.org/'
 locale = 'en-us'
 title = 'Phoenix Valley Con'
 theme = "kawaii"

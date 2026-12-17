@@ -6,9 +6,12 @@ profileImage: "images/A_PVCLogo_v4.png"
 bannerImage: "images/MainWebsiteBanner.png"
 # Version history table at the bottom of the page. Add a new entry at the TOP of the list for each update.
 versionHistory:
-  - version: "3"
-    date: 2026-12-14
-    changes: "Removed the Payments to Phoenix Valley Con and other money matters section. Discord references now refer to Telegram only. Minor spelling corrections."
+  - version: "2"
+    date: 2026-12-11
+    changes: "Major update. Added sections for Badges and Convention Identification, General Rules, Convention Rating, Dress Code, Weapons, Lost and Found, Pets, Media Relations/Photography/Videography, Sales/Flyers/Solicitation, Music and Accessibility. The separate General Rating, Discord and Telegram Chat Decorum, and Harassment sections were removed."
+  - version: "1"
+    date: 2026-12-09
+    changes: "First published version."
 ---
 
 <details class="pvc-collapse">
@@ -19,7 +22,7 @@ The primary purpose of Phoenix Valley Con is for our attendees to have fun. To e
 
 The parent company, Cactus Dog, also reserves the right to amend these rules at any time without prior or posted notice and reserves the sole right of interpretation. In any dispute, the general rule above will apply. If you have any questions, please contact the convention operations staff for assistance.
 
-As a condition of attending or hosting events, all Phoenix Valley Con attendees/artists/vendors are required to abide by this Code of Conduct for the entire duration of their participation in any event space, including the Telegram chats, even prior to Opening or after Closing Ceremonies.
+As a condition of attending or hosting events, all Phoenix Valley Con attendees/artists/vendors are required to abide by this Code of Conduct for the entire duration of their participation in any event space, including the Discord and Telegram chats, even prior to Opening or after Closing Ceremonies.
 
 </div>
 </details>
@@ -91,7 +94,7 @@ You must remove any part of your fursuit/costume covering your face upon the req
 
 Hateful, provocative, and clothing articles that imply harassment are NOT allowed. This is including, but not limited to, shirts, pants, fursuits, costumes, flags, props, or any other item at staff discretion.
 
-Some items PVC does not allow at any time:
+Some items PVC does not allow at anytime:
 
 - Any racist cosplay
 - Realistic prop weapons
@@ -168,11 +171,26 @@ No adult materials or implied adult activities or items may be placed in convent
 
 Nobody, unless approved by the convention, may sell raffle tickets or host a drawing of any kind.
 
-We cannot allow hand held signs advertising anything in exchange for anything else. Signs offering free items are permitted.
+We can not allow hand held signs advertising anything in exchange for anything else. Signs offering free items are permitted.
 
 Sales of merchandise by approved Phoenix Valley Con dealers and artists will be handled by the individual vendor. Phoenix Valley Con takes no responsibility for these transactions. Sales of merchandise not by an approved Phoenix Valley Con dealer or artist are prohibited.
 
-Transactions should take place through private communication in the method of the dealer’s choice. In the interest of maintaining the security of sensitive financial information, no divulging of personal financial information or sale should take place in a public area. Conversations about potential sales should be limited to the Dealer’s Den or Artist’s Alley channels in the Phoenix Valley Con Telegram, and no solicitation for sales should take place in any other chat area.
+Transactions should take place through private communication in the method of the dealer’s choice. In the interest of maintaining the security of sensitive financial information, no divulging of personal financial information or sale should take place in a public area. Conversations about potential sales should be limited to the Dealer’s Den or Artist’s Alley channels in the Phoenix Valley Con Discord, and no solicitation for sales should take place in any other chat area.
+
+</div>
+</details>
+
+<details class="pvc-collapse">
+<summary><i class="fas fa-credit-card" aria-hidden="true"></i> Payments to Phoenix Valley Con and other money matters</summary>
+<div class="pvc-collapse-body">
+
+Donations to Phoenix Valley Con unfortunately are not deductible from individual U.S. Federal income taxes.
+
+Checks that are presented against insufficient funds will be charged a fee of $30 per check.
+
+Phoenix Valley Con also accepts Visa, Mastercard, American Express, JCB, Discover, and Diners Club cards. Chargebacks (denying a charge) that are made for the sole purpose of avoiding payment, that are made without sufficient cause, or that are made without first attempting to resolve the dispute with Phoenix Valley Con may result in permanent revocation of membership privileges and possible legal action.
+
+Phoenix Valley Con cannot involve itself in financial disputes between individual members, and cannot divulge information about an individual member to any party other than to banking officials or legal authorities.
 
 </div>
 </details>
