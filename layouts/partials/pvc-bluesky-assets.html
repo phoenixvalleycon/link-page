@@ -1,7 +1,0 @@
-{{- /* Styles + script for the live Bluesky feed (homepage Recent Posts). */ -}}
-{{ with resources.Get "css/bluesky.css" | resources.Minify }}
-<link rel="stylesheet" href="{{ .RelPermalink }}">
-{{ end }}
-{{ with resources.Get "js/bluesky-feed.js" | resources.Minify }}
-<script src="{{ .RelPermalink }}" defer></script>
-{{ end }}
