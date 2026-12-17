@@ -1,0 +1,43 @@
+{{ define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+<div class="pvc-reg pvc-compact">
+    {{ partial "pvc-page-hero.html" . }}
+
+    {{ with .Description }}<p class="pvc-compact-lead">{{ . }}</p>{{ end }}
+
+    <section class="pvc-reg-body pvc-compact-intro kawaii-content">{{ .Content }}</section>
+
+    {{/* One card for every other page in the Get Involved menu.
+         The Apply button uses that page's `submissionButton` link; without one it shows "Opening Soon". */}}
+    <section class="pvc-apps-grid">
+        {{ range site.Menus.main }}
+        {{ if eq .Identifier "get-involved" }}
+        {{ range .Children }}
+        {{ with .Page }}
+        {{ if ne .RelPermalink $.RelPermalink }}
+        <div class="pvc-app-card">
+            {{ with .Params.icon }}<i class="{{ . }} pvc-app-icon" aria-hidden="true"></i>{{ end }}
+            <h2 class="pvc-app-title">{{ .Title }}</h2>
+            {{ with .Description }}<p class="pvc-app-desc">{{ . }}</p>{{ end }}
+            {{ partial "pvc-app-dates.html" (dict "dates" .Params.applicationDates "compact" true) }}
+            <div class="pvc-app-actions">
+                {{ with .Params.submissionButton }}{{ with .url }}
+                <a class="pvc-app-apply" href="{{ . }}" target="_blank" rel="noopener">Apply <span aria-hidden="true">→</span></a>
+                {{ end }}{{ end }}
+                {{ if not (and .Params.submissionButton .Params.submissionButton.url) }}
+                <span class="pvc-app-apply is-soon">Opening Soon</span>
+                {{ end }}
+                <a class="pvc-app-details" href="{{ .RelPermalink }}">Details</a>
+            </div>
+        </div>
+        {{ end }}
+        {{ end }}
+        {{ end }}
+        {{ end }}
+        {{ end }}
+    </section>
+
+    {{ partial "pvc-menu-siblings.html" (dict "id" "get-involved" "page" .) }}
+</div>
+{{ end }}

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en-us" data-theme="dark">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Philosophy Behind Kawaii - Phoenix Valley Con</title>
+    
+    
+    <link rel="stylesheet" href="http://localhost:1313/css/kawaii.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <meta name="description" content="Understanding the design principles that make Kawaii theme special">
+    <meta name="author" content="PVC">
+    
+    
+    <link rel="icon" href="/images/favicon_v2_48px.png">
+    
+</head>
+<body class="kawaii-body">
+    <div class="kawaii-container">
+        <header class="kawaii-header">
+    <nav class="kawaii-nav">
+        <div class="kawaii-nav-brand">
+            <a href="http://localhost:1313/" class="kawaii-logo">
+                
+                
+                
+                
+                <img src="/images/A_PVCLogo_v4_hu_3ead0ace4f160b3.webp" width="273" height="160" alt="Phoenix Valley Con" class="kawaii-logo-img">
+                
+                
+            </a>
+        </div>
+        
+        <div class="kawaii-nav-menu" id="kawaii-nav-menu">
+            
+            
+            <a href="/" class="kawaii-nav-link kawaii-nav-home ">
+                Home
+            </a>
+            
+            
+            
+            
+            <div class="kawaii-nav-dropdown">
+                <a href="/attending/" class="kawaii-nav-link kawaii-nav-parent kawaii-nav-attending " aria-haspopup="true">
+                    Attending
+                    <svg class="kawaii-nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </a>
+                <div class="kawaii-nav-submenu">
+                    
+                    <a href="/hotel/" class="kawaii-nav-sublink ">Hotel</a>
+                    
+                    <a href="/attending/programming/" class="kawaii-nav-sublink ">Programming</a>
+                    
+                    <a href="/attending/event-map/" class="kawaii-nav-sublink ">Event Map</a>
+                    
+                    <a href="/attending/dealers-map/" class="kawaii-nav-sublink ">Dealers Map</a>
+                    
+                    <a href="/attending/local-map/" class="kawaii-nav-sublink ">Local Map</a>
+                    
+                </div>
+            </div>
+            
+            
+            
+            <a href="/registration/" class="kawaii-nav-link kawaii-nav-registration ">
+                Registration
+            </a>
+            
+            
+            
+            
+            <div class="kawaii-nav-dropdown">
+                <a href="/get-involved/" class="kawaii-nav-link kawaii-nav-parent kawaii-nav-get-involved " aria-haspopup="true">
+                    Get Involved
+                    <svg class="kawaii-nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </a>
+                <div class="kawaii-nav-submenu">
+                    
+                    <a href="/get-involved/all-applications/" class="kawaii-nav-sublink ">All Applications</a>
+                    
+                    <a href="/get-involved/dealers-artists/" class="kawaii-nav-sublink ">Dealers/Artists</a>
+                    
+                    <a href="/get-involved/dj-application/" class="kawaii-nav-sublink ">DJ Application</a>
+                    
+                    <a href="/get-involved/panels/" class="kawaii-nav-sublink ">Panels</a>
+                    
+                    <a href="/get-involved/volunteer/" class="kawaii-nav-sublink ">Volunteer</a>
+                    
+                    <a href="/get-involved/staff/" class="kawaii-nav-sublink ">Staff</a>
+                    
+                </div>
+            </div>
+            
+            
+            
+            
+            <div class="kawaii-nav-dropdown">
+                <a href="/about/" class="kawaii-nav-link kawaii-nav-parent kawaii-nav-about " aria-haspopup="true">
+                    About
+                    <svg class="kawaii-nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </a>
+                <div class="kawaii-nav-submenu">
+                    
+                    <a href="/about/charity/" class="kawaii-nav-sublink ">Charity</a>
+                    
+                    <a href="/about/faq/" class="kawaii-nav-sublink ">FAQ</a>
+                    
+                    <a href="/about/code-of-conduct/" class="kawaii-nav-sublink ">Code of Conduct</a>
+                    
+                    <a href="/about/hotel-policy/" class="kawaii-nav-sublink ">Hotel Policy</a>
+                    
+                    <a href="/about/privacy-policy/" class="kawaii-nav-sublink ">Privacy Policy</a>
+                    
+                </div>
+            </div>
+            
+            
+            
+            
+
+            
+            
+            <div class="kawaii-nav-social kawaii-social-links">
+                
+<a href="https://twitter.com/PhxValleyCon" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="twitter">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+    </svg>
+    
+</a>
+
+<a href="https://bsky.app/profile/phoenixvalleycon.com" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="bluesky">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/>
+    </svg>
+    
+</a>
+
+<a href="https://t.me/&#43;6RYA0OweNDJmNDcz" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="telegram">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+    </svg>
+    
+</a>
+
+<a href="mailto:PHXValleyCon@gmail.com" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="email">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-10 6L2 7"/>
+    </svg>
+    
+</a>
+
+            </div>
+            
+        </div>
+        
+        <div class="kawaii-nav-extras">
+            
+            <div class="kawaii-header-social kawaii-social-links">
+                
+<a href="https://twitter.com/PhxValleyCon" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="twitter">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+    </svg>
+    
+</a>
+
+<a href="https://bsky.app/profile/phoenixvalleycon.com" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="bluesky">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/>
+    </svg>
+    
+</a>
+
+<a href="https://t.me/&#43;6RYA0OweNDJmNDcz" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="telegram">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+    </svg>
+    
+</a>
+
+<a href="mailto:PHXValleyCon@gmail.com" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="email">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-10 6L2 7"/>
+    </svg>
+    
+</a>
+
+            </div>
+            
+
+            
+            <button class="kawaii-search-toggle" aria-label="Toggle search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="M21 21l-4.35-4.35"></path>
+                </svg>
+            </button>
+            
+
+            <button class="kawaii-mobile-toggle" aria-label="Toggle mobile menu">
+                <span class="kawaii-hamburger"></span>
+                <span class="kawaii-hamburger"></span>
+                <span class="kawaii-hamburger"></span>
+            </button>
+        </div>
+    </nav>
+</header>
+        
+        <main class="kawaii-main">
+            
+<article class="kawaii-article">
+    <header class="kawaii-article-header">
+        <div class="kawaii-article-meta">
+            <time class="kawaii-date" datetime="2024-01-12">
+                January 12, 2024
+            </time>
+            
+            <div class="kawaii-tags">
+                
+                <span class="kawaii-tag">#design</span>
+                
+                <span class="kawaii-tag">#philosophy</span>
+                
+                <span class="kawaii-tag">#ui-ux</span>
+                
+            </div>
+            
+        </div>
+        <h1 class="kawaii-article-title">Design Philosophy Behind Kawaii</h1>
+        
+        <p class="kawaii-article-description">Understanding the design principles that make Kawaii theme special</p>
+        
+    </header>
+    
+    <div class="kawaii-content">
+        <p>Creating the <strong>Kawaii</strong> theme wasn&rsquo;t just about making something that looks good - it was about crafting an experience that feels delightful, modern, and accessible to everyone.</p>
+<h2 id="core-principles">Core Principles</h2>
+<h3 id="1-simplicity-first">1. Simplicity First</h3>
+<p>We believe that the best designs are often the simplest ones. Kawaii embraces:</p>
+<ul>
+<li><strong>Clean layouts</strong> with plenty of whitespace</li>
+<li><strong>Minimal cognitive load</strong> for readers</li>
+<li><strong>Intuitive navigation</strong> that doesn&rsquo;t require explanation</li>
+<li><strong>Focus on content</strong> without distracting elements</li>
+</ul>
+<h3 id="2-delightful-interactions">2. Delightful Interactions</h3>
+<p>Small details make a big difference:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-css" data-lang="css"><span style="display:flex;"><span><span style="color:#75715e">/* Example: Smooth hover transitions */</span>
+</span></span><span style="display:flex;"><span>.<span style="color:#a6e22e">kawaii-post-card</span>:<span style="color:#a6e22e">hover</span> {
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">transform</span>: translateY(<span style="color:#ae81ff">-4</span><span style="color:#66d9ef">px</span>);
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">box-shadow</span>: <span style="color:#a6e22e">var</span>(<span style="color:#f92672">--</span>kawaii<span style="color:#f92672">-</span>shadow<span style="color:#f92672">-</span>xl);
+</span></span><span style="display:flex;"><span>}
+</span></span></code></pre></div><ul>
+<li>Micro-animations that provide feedback</li>
+<li>Smooth transitions between states</li>
+<li>Playful but purposeful effects</li>
+<li>Responsive design that feels natural</li>
+</ul>
+<h3 id="3-accessibility-matters">3. Accessibility Matters</h3>
+<p>Design should be inclusive:</p>
+<ul>
+<li>High contrast ratios for readability</li>
+<li>Keyboard navigation support</li>
+<li>Screen reader friendly markup</li>
+<li>Respect for reduced motion preferences</li>
+</ul>
+<h3 id="4-performance-by-design">4. Performance by Design</h3>
+<p>Beautiful doesn&rsquo;t have to mean slow:</p>
+<ul>
+<li>Optimized CSS with minimal overhead</li>
+<li>Efficient JavaScript interactions</li>
+<li>Lazy loading for images</li>
+<li>Clean HTML structure</li>
+</ul>
+<h2 id="color-psychology">Color Psychology</h2>
+<p>Our color palette was carefully chosen:</p>
+<ul>
+<li><strong>Primary Pink (#ff6b9d)</strong>: Warmth and creativity</li>
+<li><strong>Secondary Blue (#6b73ff)</strong>: Trust and professionalism</li>
+<li><strong>Accent Teal (#00d4aa)</strong>: Growth and harmony</li>
+<li><strong>Warning Orange (#ffa726)</strong>: Energy and attention</li>
+</ul>
+<h2 id="typography-choices">Typography Choices</h2>
+<p>We selected <strong>Inter</strong> as our primary font because:</p>
+<ul>
+<li>Excellent readability at all sizes</li>
+<li>Modern and clean appearance</li>
+<li>Great multilingual support</li>
+<li>Optimal for both print and digital</li>
+</ul>
+<p>For code, <strong>JetBrains Mono</strong> provides:</p>
+<ul>
+<li>Clear distinction between characters</li>
+<li>Reduced eye strain during long reading sessions</li>
+<li>Professional developer aesthetic</li>
+</ul>
+<h2 id="mobile-first-approach">Mobile-First Approach</h2>
+<p>With over 50% of web traffic coming from mobile devices, we designed Kawaii with mobile-first principles:</p>
+<ol>
+<li><strong>Touch targets</strong> are properly sized (minimum 44px)</li>
+<li><strong>Navigation</strong> works perfectly with thumbs</li>
+<li><strong>Content</strong> is readable without zooming</li>
+<li><strong>Performance</strong> is optimized for mobile networks</li>
+</ol>
+<h2 id="the-kawaii-factor">The &ldquo;Kawaii&rdquo; Factor</h2>
+<p>The term &ldquo;kawaii&rdquo; (可愛い) means &ldquo;cute&rdquo; or &ldquo;adorable&rdquo; in Japanese, but for us, it represents:</p>
+<ul>
+<li><strong>Attention to detail</strong> in every interaction</li>
+<li><strong>Warmth</strong> in design that makes users smile</li>
+<li><strong>Playfulness</strong> balanced with professionalism</li>
+<li><strong>Care</strong> in crafting each component</li>
+</ul>
+<h2 id="feedback-loop">Feedback Loop</h2>
+<p>Design is never finished. We continuously:</p>
+<ul>
+<li>Gather user feedback</li>
+<li>Monitor performance metrics</li>
+<li>Test with real users</li>
+<li>Iterate based on learnings</li>
+</ul>
+<h2 id="whats-next">What&rsquo;s Next?</h2>
+<p>The design philosophy of Kawaii will continue to evolve:</p>
+<ul>
+<li>More customization options</li>
+<li>Better accessibility features</li>
+<li>Performance optimizations</li>
+<li>Community-driven improvements</li>
+</ul>
+<hr>
+<p><em>Design is not just what it looks like and feels like. Design is how it works.</em> - Steve Jobs</p>
+
+    </div>
+    
+    
+    <nav class="kawaii-post-nav">
+        
+        <a href="http://localhost:1313/posts/customization-guide/" class="kawaii-nav-prev">
+            <span class="kawaii-nav-arrow">←</span>
+            <span class="kawaii-nav-text">Complete Customization Guide</span>
+        </a>
+        
+        
+        
+        <a href="http://localhost:1313/posts/welcome-to-kawaii/" class="kawaii-nav-next">
+            <span class="kawaii-nav-text">Welcome to Kawaii Theme</span>
+            <span class="kawaii-nav-arrow">→</span>
+        </a>
+        
+    </nav>
+    
+</article>
+
+        </main>
+        
+        <footer class="kawaii-footer">
+    <div class="kawaii-footer-content">
+        <div class="kawaii-footer-section">
+            <div class="kawaii-footer-brand">
+                <span class="kawaii-footer-logo">Phoenix Valley Con &amp; Cactus Dog</span>
+                <p class="kawaii-footer-description">
+                    Arizona&#39;s Hottest 18&#43; Furry Con!
+                </p>
+            </div>
+        </div>
+        
+        
+        <div class="kawaii-footer-section">
+            <h4 class="kawaii-footer-title">Connect With Us!</h4>
+            <div class="kawaii-social-links">
+                
+<a href="https://twitter.com/PhxValleyCon" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="twitter">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+    </svg>
+    
+</a>
+
+<a href="https://bsky.app/profile/phoenixvalleycon.com" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="bluesky">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/>
+    </svg>
+    
+</a>
+
+<a href="https://t.me/&#43;6RYA0OweNDJmNDcz" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="telegram">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+    </svg>
+    
+</a>
+
+<a href="mailto:PHXValleyCon@gmail.com" class="kawaii-social-link" target="_blank" rel="noopener noreferrer" aria-label="email">
+    
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <path d="m22 7-10 6L2 7"/>
+    </svg>
+    
+</a>
+
+            </div>
+        </div>
+        
+        
+        
+    </div>
+    
+    <div class="kawaii-footer-bottom">
+        <div class="kawaii-footer-bottom-content">
+            <p class="kawaii-copyright">
+                © 2026 Phoenix Valley Con &amp; Cactus Dog. 
+                All rights reserved.
+            </p>
+            <p class="kawaii-theme-credit">
+                Powered by <a href="https://gohugo.io" target="_blank" rel="noopener">Hugo</a> 
+                & <span class="kawaii-heart">💖</span> Kawaii Theme
+            </p>
+        </div>
+    </div>
+</footer>
+    </div>
+    
+    <script src="/js/kawaii.js"></script>
+</body>
+</html>

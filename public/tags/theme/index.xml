@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Theme on Phoenix Valley Con</title>
+		<link>http://localhost:1313/tags/theme/</link>
+		<description>Recent content in Theme on Phoenix Valley Con</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 15 Jan 2024 10:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/theme/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Welcome to Kawaii Theme</title>
+				<link>http://localhost:1313/posts/welcome-to-kawaii/</link>
+				<pubDate>Mon, 15 Jan 2024 10:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/welcome-to-kawaii/</guid>
+				<description>&lt;p&gt;We&amp;rsquo;re excited to introduce you to &lt;strong&gt;Kawaii&lt;/strong&gt; - a modern Hugo theme that brings together clean design, beautiful animations, and delightful user experiences.&lt;/p&gt;&#xA;&lt;h2 id=&#34;what-makes-kawaii-special&#34;&gt;What Makes Kawaii Special?&lt;/h2&gt;&#xA;&lt;h3 id=&#34;-modern-aesthetics&#34;&gt;🎨 Modern Aesthetics&lt;/h3&gt;&#xA;&lt;p&gt;The theme features a contemporary design language with:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Clean typography using Inter font family&lt;/li&gt;&#xA;&lt;li&gt;Thoughtful spacing and layout&lt;/li&gt;&#xA;&lt;li&gt;Beautiful color gradients and hover effects&lt;/li&gt;&#xA;&lt;li&gt;Smooth animations that enhance user interaction&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;-dark-mode-support&#34;&gt;🌙 Dark Mode Support&lt;/h3&gt;&#xA;&lt;p&gt;Kawaii automatically detects your system preferences and provides:&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
