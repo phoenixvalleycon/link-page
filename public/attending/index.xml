@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Attending on Phoenix Valley Con</title>
-		<link>http://localhost:1313/attending/</link>
+		<link>https://phoenixvalleycon.com/attending/</link>
 		<description>Recent content in Attending on Phoenix Valley Con</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,34 +10,34 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/attending/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://phoenixvalleycon.com/attending/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Dealers Map</title>
-				<link>http://localhost:1313/attending/dealers-map/</link>
+				<link>https://phoenixvalleycon.com/attending/dealers-map/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/attending/dealers-map/</guid>
-				<description>&lt;p&gt;The dealers map is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;http://localhost:1313/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://phoenixvalleycon.com/attending/dealers-map/</guid>
+				<description>&lt;p&gt;The dealers map is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;https://phoenixvalleycon.com/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 			<item>
 				<title>Event Map</title>
-				<link>http://localhost:1313/attending/event-map/</link>
+				<link>https://phoenixvalleycon.com/attending/event-map/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/attending/event-map/</guid>
-				<description>&lt;p&gt;The event map is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;http://localhost:1313/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://phoenixvalleycon.com/attending/event-map/</guid>
+				<description>&lt;p&gt;The event map is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;https://phoenixvalleycon.com/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 			<item>
 				<title>Local Map</title>
-				<link>http://localhost:1313/attending/local-map/</link>
+				<link>https://phoenixvalleycon.com/attending/local-map/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/attending/local-map/</guid>
-				<description>&lt;p&gt;The local map is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;http://localhost:1313/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://phoenixvalleycon.com/attending/local-map/</guid>
+				<description>&lt;p&gt;The local map is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;https://phoenixvalleycon.com/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 			<item>
 				<title>Programming</title>
-				<link>http://localhost:1313/attending/programming/</link>
+				<link>https://phoenixvalleycon.com/attending/programming/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/attending/programming/</guid>
-				<description>&lt;p&gt;The programming schedule is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;http://localhost:1313/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://phoenixvalleycon.com/attending/programming/</guid>
+				<description>&lt;p&gt;The programming schedule is coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;https://phoenixvalleycon.com/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 	</channel>
 </rss>

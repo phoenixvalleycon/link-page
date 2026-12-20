@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Get Involved on Phoenix Valley Con</title>
-		<link>http://localhost:1313/get-involved/</link>
+		<link>https://phoenixvalleycon.com/get-involved/</link>
 		<description>Recent content in Get Involved on Phoenix Valley Con</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,47 +10,47 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/get-involved/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://phoenixvalleycon.com/get-involved/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>All Applications</title>
-				<link>http://localhost:1313/get-involved/all-applications/</link>
+				<link>https://phoenixvalleycon.com/get-involved/all-applications/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/get-involved/all-applications/</guid>
+				<guid>https://phoenixvalleycon.com/get-involved/all-applications/</guid>
 				<description>&lt;p&gt;Pick an application below. Each one opens in a new tab. Use &lt;strong&gt;Details&lt;/strong&gt; to read more about the role first. All applicants must be 18+.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>DJ Application</title>
-				<link>http://localhost:1313/get-involved/dj-application/</link>
+				<link>https://phoenixvalleycon.com/get-involved/dj-application/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/get-involved/dj-application/</guid>
-				<description>&lt;p&gt;Details and the application form are coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;http://localhost:1313/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://phoenixvalleycon.com/get-involved/dj-application/</guid>
+				<description>&lt;p&gt;Details and the application form are coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;https://phoenixvalleycon.com/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 			<item>
 				<title>Dealers/Artists</title>
-				<link>http://localhost:1313/get-involved/dealers-artists/</link>
+				<link>https://phoenixvalleycon.com/get-involved/dealers-artists/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/get-involved/dealers-artists/</guid>
-				<description>&lt;p&gt;Details and the dealer and artist application are coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;http://localhost:1313/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://phoenixvalleycon.com/get-involved/dealers-artists/</guid>
+				<description>&lt;p&gt;Details and the dealer and artist application are coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;https://phoenixvalleycon.com/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 			<item>
 				<title>Panels</title>
-				<link>http://localhost:1313/get-involved/panels/</link>
+				<link>https://phoenixvalleycon.com/get-involved/panels/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/get-involved/panels/</guid>
+				<guid>https://phoenixvalleycon.com/get-involved/panels/</guid>
 				<description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Thank you for your interest in hosting a panel at Phoenix Valley Con! Panels cover a wide range of topics, including NSFW content. Panel topics can be anything related to being a furry, Meet &amp;amp; Greets designed to socialize with other attendees in topics of interest, making art, writing stories, and more! We also encourage panels relating to furry adjacent media, trading card games, role playing games, fandom and pop culture history, and many other topics. If you have a panel submission, please submit your ideas using our panel application!&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Volunteer</title>
-				<link>http://localhost:1313/get-involved/volunteer/</link>
+				<link>https://phoenixvalleycon.com/get-involved/volunteer/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/get-involved/volunteer/</guid>
-				<description>&lt;p&gt;Details and the volunteer sign-up are coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;http://localhost:1313/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
+				<guid>https://phoenixvalleycon.com/get-involved/volunteer/</guid>
+				<description>&lt;p&gt;Details and the volunteer sign-up are coming soon. Follow us on Bluesky for updates!&lt;/p&gt;&#xA;&lt;figure class=&#34;pvc-wip&#34;&gt;&#xA;  &lt;img src=&#34;https://phoenixvalleycon.com/images/WIPPlaceholder.png&#34; alt=&#34;Pardon our dust! Waila in a hard hat in front of a building under construction&#34; width=&#34;843&#34; height=&#34;592&#34; loading=&#34;lazy&#34;&gt;&#xA;&lt;/figure&gt;</description>
 			</item>
 			<item>
 				<title>Staff</title>
-				<link>http://localhost:1313/get-involved/staff/</link>
+				<link>https://phoenixvalleycon.com/get-involved/staff/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/get-involved/staff/</guid>
+				<guid>https://phoenixvalleycon.com/get-involved/staff/</guid>
 				<description>&lt;p&gt;Links to Job descriptions inside! Must be 18+&lt;/p&gt;</description>
 			</item>
 	</channel>
