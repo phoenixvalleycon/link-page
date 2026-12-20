@@ -2444,3 +2444,32 @@ body *:not(input):not(textarea):not(select) {
   font-weight: 600;
   text-shadow: var(--pvc-banner-text-shadow);
 }
+
+/* ===== Phones: menu headings open their list in place when tapped =====
+   (overrides the desktop hover/focus slide, which pushed the list off to the left) */
+@media (max-width: 768px) {
+  .kawaii-nav-open .kawaii-nav-dropdown .kawaii-nav-submenu,
+  .kawaii-nav-open .kawaii-nav-dropdown:hover .kawaii-nav-submenu,
+  .kawaii-nav-open .kawaii-nav-dropdown:focus-within .kawaii-nav-submenu {
+    display: none;
+    transform: none;
+    transition: none;
+  }
+
+  .kawaii-nav-open .kawaii-nav-dropdown.kawaii-nav-dropdown-open .kawaii-nav-submenu {
+    display: flex;
+  }
+
+  .kawaii-nav-open .kawaii-nav-chevron {
+    display: inline-block;
+  }
+
+  .kawaii-nav-open .kawaii-nav-dropdown:hover .kawaii-nav-chevron,
+  .kawaii-nav-open .kawaii-nav-dropdown:focus-within .kawaii-nav-chevron {
+    transform: none;
+  }
+
+  .kawaii-nav-open .kawaii-nav-dropdown.kawaii-nav-dropdown-open .kawaii-nav-chevron {
+    transform: rotate(180deg);
+  }
+}

@@ -1,4 +1,4 @@
 ---
-title: "Welcome to Kawaii Theme"
-description: "A modern and cool Hugo theme with beautiful kawaii aesthetics"
+title: "Phoenix Valley Con"
+description: "Arizona's HOTTEST Furry convention!"
 ---

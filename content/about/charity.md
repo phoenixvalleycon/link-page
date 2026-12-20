@@ -6,9 +6,18 @@ profileImage: "images/A_PVCLogo_v4.png"
 bannerImage: "images/MainWebsiteBanner.png"
 ---
 
+<a class="pvc-charity-logo" href="https://www.lostourhome.org/" target="_blank" rel="noopener"><img src="/images/lost-our-home-logo.png" width="428" height="178" alt="Lost Our Home Pet Rescue logo: Helping people. Saving pets."></a>
+
 ## Lost Our Home Pet Rescue
 
 [Lost Our Home Pet Rescue](https://www.lostourhome.org/) is a Phoenix-area nonprofit that helps pets *and* the people who love them get through hard times. Instead of only rescuing animals after they've been given up, they work to keep families and their pets together whenever they can.
+
+<figure class="pvc-video">
+<div class="pvc-video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/K_zK3MFc0O0" title="Who Is Lost Our Home Pet Rescue" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<figcaption>Who Is Lost Our Home Pet Rescue</figcaption>
+</figure>
 
 ## Their Story
 

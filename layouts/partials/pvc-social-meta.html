@@ -1,0 +1,31 @@
+{{/* Link preview ("Open Graph") tags used by Discord, Telegram, Bluesky, X, etc.
+     The picture is the logo from share_logo in hugo.toml, centered on a 1200x630 card. */}}
+{{- $title := .Title | default site.Title -}}
+{{- $description := .Description | default site.Params.description -}}
+<meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.Title }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $description }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ $title }}">
+    <meta name="twitter:description" content="{{ $description }}">
+    {{- with site.Params.share_logo }}
+    {{- with resources.Get . }}
+    {{- $logo := .Process "fit 1000x510" }}
+    {{- $left := div (sub 1200 $logo.Width) 2 }}
+    {{- $top := div (sub 630 $logo.Height) 2 }}
+    {{- $right := sub 1200 (add $logo.Width $left) }}
+    {{- $bottom := sub 630 (add $logo.Height $top) }}
+    {{- $card := $logo.Filter (images.Padding $top $right $bottom $left "#111827") }}
+    {{- $card = $card.Process "jpg q90 #111827" }}
+    <meta property="og:image" content="{{ $card.Permalink }}">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="{{ $card.Width }}">
+    <meta property="og:image:height" content="{{ $card.Height }}">
+    <meta property="og:image:alt" content="{{ site.Title }} logo">
+    <meta name="twitter:image" content="{{ $card.Permalink }}">
+    <meta name="twitter:image:alt" content="{{ site.Title }} logo">
+    {{- end }}
+    {{- end }}

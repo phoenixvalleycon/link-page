@@ -39,6 +39,35 @@
         }
     }
 
+    // Phones: tapping a menu heading (Attending, Get Involved, About) opens or closes
+    // its list in place instead of going to that page. Only one list is open at a time.
+    function initMobileDropdowns() {
+        const phone = window.matchMedia('(max-width: 768px)');
+        const dropdowns = document.querySelectorAll('.kawaii-nav-dropdown');
+
+        function setOpen(dropdown, open) {
+            dropdown.classList.toggle('kawaii-nav-dropdown-open', open);
+            const parent = dropdown.querySelector('.kawaii-nav-parent');
+            if (parent) parent.setAttribute('aria-expanded', open ? 'true' : 'false');
+        }
+
+        dropdowns.forEach(dropdown => {
+            const parent = dropdown.querySelector('.kawaii-nav-parent');
+            if (!parent) return;
+            parent.addEventListener('click', (e) => {
+                if (!phone.matches) return;
+                e.preventDefault();
+                const open = !dropdown.classList.contains('kawaii-nav-dropdown-open');
+                dropdowns.forEach(other => setOpen(other, other === dropdown && open));
+            });
+        });
+
+        // Start closed again whenever the menu is reopened or the screen grows past phone size
+        const toggle = document.querySelector('.kawaii-mobile-toggle');
+        if (toggle) toggle.addEventListener('click', () => dropdowns.forEach(d => setOpen(d, false)));
+        phone.addEventListener('change', () => dropdowns.forEach(d => setOpen(d, false)));
+    }
+
     // Smooth scroll for anchor links
     function initSmoothScroll() {
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -286,6 +315,7 @@
     function init() {
         initThemeToggle();
         initMobileMenu();
+        initMobileDropdowns();
         initSmoothScroll();
         initScrollHeader();
         initScrollAnimations();

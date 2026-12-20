@@ -19,6 +19,28 @@
     </section>
     {{ end }}
 
+    {{/* Room rates, deadline, parking and address (roomDetails in content/hotel.md) */}}
+    {{ with .Params.roomDetails }}
+    <section class="pvc-room-details">
+        <h2>{{ .title }}</h2>
+        {{ with $.Params.venue }}<p class="pvc-room-venue"><i class="fas fa-hotel" aria-hidden="true"></i> {{ . }}</p>{{ end }}
+        <ul class="pvc-room-rates">
+            {{ range .rates }}
+            <li><strong>{{ .price }}</strong><span>{{ .guests }}</span></li>
+            {{ end }}
+        </ul>
+        {{ with .ratesNote }}<p class="pvc-room-note">{{ . }}</p>{{ end }}
+        <dl class="pvc-room-facts">
+            {{ range .facts }}
+            <div>
+                <dt><i class="{{ .icon }}" aria-hidden="true"></i> {{ .label }}</dt>
+                <dd>{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .text }}</a>{{ else }}{{ .text }}{{ end }}</dd>
+            </div>
+            {{ end }}
+        </dl>
+    </section>
+    {{ end }}
+
     {{/* Page text (the perk badges) sits right under the booking card */}}
     {{ with .Content }}
     <section class="pvc-reg-body pvc-hotel-body kawaii-content">{{ . }}</section>
@@ -34,7 +56,7 @@
     {{ end }}
     <figure class="pvc-hotel-photo">
         <img src="{{ $src }}"{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} alt="{{ $.Params.hotelImageAlt | default $.Params.venue }}" loading="lazy">
-        {{ with $.Params.venue }}<figcaption>{{ . }}</figcaption>{{ end }}
+        {{ with $.Params.venue }}<figcaption>{{ with $.Params.hotelGalleryURL }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.venue }} <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{{ else }}{{ . }}{{ end }}</figcaption>{{ end }}
     </figure>
     {{ end }}
 

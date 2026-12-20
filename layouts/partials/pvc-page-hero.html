@@ -1,7 +1,7 @@
 {{- /* Shared banner header for the Registration and Hotel pages.
        Loads Font Awesome + the page styles, then draws the banner. */ -}}
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-{{ with resources.Get "css/registration.css" | resources.Minify }}
+{{ with resources.Get "css/registration.css" | resources.Minify | fingerprint }}
 <link rel="stylesheet" href="{{ .RelPermalink }}">
 {{ end }}
 
@@ -21,10 +21,14 @@
         <img class="pvc-reg-logo" src="{{ . }}" alt="{{ $.Params.name | default site.Title }}">
         {{ end }}
         <h1 class="pvc-reg-title">{{ .Title }}</h1>
+        {{/* Pages with a room rates box (Hotel) show the venue there instead */}}
+        {{ $venue := cond (isset .Params "roomdetails") "" .Params.venue }}
+        {{ if or .Params.dates $venue }}
         <ul class="pvc-reg-facts">
             {{ with .Params.dates }}<li><i class="fas fa-calendar-days" aria-hidden="true"></i> {{ . }}</li>{{ end }}
-            {{ with .Params.venue }}<li><i class="fas fa-location-dot" aria-hidden="true"></i> {{ . }}</li>{{ end }}
+            {{ with $venue }}<li><i class="fas fa-location-dot" aria-hidden="true"></i> {{ . }}</li>{{ end }}
         </ul>
+        {{ end }}
         {{ with .Params.notice }}
         <p class="pvc-reg-notice"><i class="fas fa-id-card" aria-hidden="true"></i> {{ . }}</p>
         {{ end }}

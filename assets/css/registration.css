@@ -1318,3 +1318,249 @@ body:has(.pvc-reg) {
     margin-left: -1rem;
   }
 }
+
+/* Notice badge under the date/venue (Registration 18+, Hotel 21+): solid enough to read over the banner */
+.pvc-reg-hero .pvc-reg-notice {
+  background: rgba(10, 14, 26, 0.85);
+}
+
+.pvc-hotel-page .pvc-reg-hero .pvc-reg-notice {
+  margin-top: 0.75rem;
+}
+
+/* ===== Hotel: room rates and booking details ===== */
+.pvc-room-details {
+  max-width: 52rem;
+  margin: 0 auto 1.5rem;
+  padding: 1.5rem;
+  border-radius: 20px;
+  background: rgba(10, 14, 26, 0.88);
+  border: 2px solid rgba(94, 234, 212, 0.5);
+  text-align: center;
+}
+
+.pvc-room-venue {
+  margin: 0 0 1.1rem;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.pvc-room-venue i {
+  margin-right: 0.3rem;
+  color: #5eead4;
+}
+
+.pvc-room-details h2 {
+  margin: 0 0 0.4rem;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.pvc-room-rates {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+.pvc-room-rates li {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0.9rem 0.5rem;
+  border-radius: 14px;
+  background: rgba(94, 234, 212, 0.1);
+  color: #e5e7eb;
+}
+
+.pvc-room-rates strong {
+  color: #5eead4;
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+.pvc-room-note {
+  margin: 0.6rem 0 1.25rem;
+  color: #cbd5e1;
+}
+
+.pvc-room-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem 1.5rem;
+  margin: 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: left;
+}
+
+.pvc-room-facts dt {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+}
+
+.pvc-room-facts dt i {
+  width: 1.3rem;
+  color: #5eead4;
+}
+
+.pvc-room-facts dd {
+  margin: 0.15rem 0 0;
+  color: #fff;
+  font-weight: 700;
+}
+
+.pvc-room-facts a {
+  color: #5eead4;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .pvc-room-details {
+    padding: 1.25rem 1rem;
+  }
+
+  .pvc-room-rates {
+    gap: 0.5rem;
+  }
+
+  .pvc-room-rates strong {
+    font-size: 1.5rem;
+  }
+
+  .pvc-room-rates span {
+    font-size: 0.9rem;
+  }
+
+  .pvc-room-facts {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Registration tiers: what each tier includes ===== */
+.pvc-reg-tier:has(.pvc-reg-tier-perks) .pvc-reg-tier-desc {
+  flex: 0 0 auto;
+}
+
+.pvc-reg-tier-perks {
+  flex: 1;
+  align-self: stretch;
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid var(--kawaii-border);
+  text-align: left;
+}
+
+.pvc-reg-tier-perks li {
+  display: flex;
+  gap: 0.6rem;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  line-height: 1.4;
+  color: var(--kawaii-text-primary);
+}
+
+.pvc-reg-tier-perks li::before,
+.pvc-reg-tier-perks li::marker {
+  content: none;
+  display: none;
+}
+
+.pvc-reg-tier-perks i {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--kawaii-primary);
+}
+
+/* Line the lists up across the three cards on wide screens */
+@media (min-width: 960px) {
+  .pvc-reg-tier:has(.pvc-reg-tier-perks) {
+    display: grid;
+    grid-row: span 6;
+    grid-template-rows: subgrid;
+    row-gap: 0;
+    justify-items: center;
+  }
+
+  .pvc-reg-tier-perks {
+    justify-self: stretch;
+  }
+}
+
+.pvc-reg-tier-perks .pvc-reg-tier-intro {
+  font-weight: 700;
+}
+
+/* Hotel: name under the photo links to Hilton's photo gallery */
+.pvc-hotel-photo figcaption a {
+  color: #5eead4;
+  text-decoration: underline;
+}
+
+.pvc-hotel-photo figcaption a:hover {
+  color: #fff;
+}
+
+.pvc-hotel-photo figcaption a i {
+  margin-left: 0.25rem;
+  font-size: 0.8em;
+}
+
+/* ===== Embedded videos (e.g. the Charity page) ===== */
+.pvc-video {
+  max-width: 48rem;
+  margin: 2rem auto;
+}
+
+.pvc-video-frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.7);
+}
+
+.pvc-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.pvc-video figcaption {
+  margin-top: 0.6rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--kawaii-text-muted);
+}
+
+/* ===== Charity logo on a white card (the logo's blue text needs a light background) ===== */
+.pvc-charity-logo {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 2rem;
+  padding: 1rem 1.5rem;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.7);
+  transition: transform 0.15s ease;
+}
+
+.pvc-charity-logo:hover {
+  transform: translateY(-2px);
+}
+
+.pvc-charity-logo img {
+  display: block;
+  width: 360px;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}

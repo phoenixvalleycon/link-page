@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ block "title" . }}{{ .Site.Title }}{{ end }}</title>
     
-    {{ $style := resources.Get "css/kawaii.css" | resources.Minify }}
-    <link rel="stylesheet" href="{{ $style.Permalink }}">
+    {{ $style := resources.Get "css/kawaii.css" | resources.Minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,6 +14,7 @@
     
     <meta name="description" content="{{ .Description | default .Site.Params.description }}">
     <meta name="author" content="{{ .Site.Params.author }}">
+    {{ partial "pvc-social-meta.html" . }}
     
     {{ if .Site.Params.favicon }}
     <link rel="icon" href="{{ .Site.Params.favicon | relURL }}">
@@ -30,6 +31,8 @@
         {{ partial "footer.html" . }}
     </div>
     
-    <script src="{{ "js/kawaii.js" | relURL }}"></script>
+    {{/* ?v= changes whenever the script changes, so browsers fetch the new copy */}}
+    {{ $js := "themes/kawaii/static/js/kawaii.js" }}
+    <script src="{{ "js/kawaii.js" | relURL }}{{ if fileExists $js }}?v={{ readFile $js | md5 | truncate 8 "" }}{{ end }}"></script>
 </body>
 </html>
