@@ -1564,3 +1564,42 @@ body:has(.pvc-reg) {
   height: auto;
   margin: 0;
 }
+
+/* Numbered policy lists (e.g. Dealer Policies): 1, 2, 3 with a, b, c underneath */
+.pvc-collapse-body ol ol,
+.pvc-collapse-body ol ol > li {
+  list-style: lower-alpha;
+  margin-top: 0.4rem;
+}
+
+.pvc-collapse-body ol > li {
+  margin-bottom: 0.6rem;
+}
+
+/* Phones: long application buttons ("Dealer/Artist Application") shrink a little and
+   wrap their words inside the button instead of being cut off, with the icon and
+   arrow kept on the same line as the text */
+@media (max-width: 480px) {
+  .pvc-submit-btn {
+    max-width: 100%;
+    flex-wrap: nowrap;
+    white-space: normal;
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    line-height: 1.25;
+  }
+
+  .pvc-submit-btn > span:not(.kawaii-hero-register-arrow) {
+    min-width: 0;
+  }
+
+  .pvc-submit-btn > i,
+  .pvc-submit-btn .kawaii-hero-register-arrow {
+    flex-shrink: 0;
+  }
+
+  .pvc-submit-btn.is-soon {
+    flex-wrap: wrap;
+  }
+}
