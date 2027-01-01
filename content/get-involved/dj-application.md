@@ -5,14 +5,14 @@ icon: "fas fa-headphones"
 weight: 1
 profileImage: "images/A_PVCLogo_v4.png"
 bannerImage: "images/MainWebsiteBanner.png"
-# Application window, shown on this page and on its All Applications card
+# Application status badge, shown on this page and on its All Applications card
 applicationDates:
-  opening: "January 1st 2027"
+  status: "Currently Open!"
   closing: "May 1st 2027"
+# Big application button. If `url` is emptied, the button shows "Opening Soon".
+submissionButton:
+  text: "DJ Application"
+  url: "https://docs.google.com/forms/d/e/1FAIpQLSd5gQkA8W6LkJG8fvH4DLt5etnJcY2T0PRtaxfkYMwXm_hAXA/viewform"
 ---
 
-Details and the application form are coming soon. Follow us on Bluesky for updates!
-
-<figure class="pvc-wip">
-  <img src="/images/WIPPlaceholder.png" alt="Pardon our dust! Waila in a hard hat in front of a building under construction" width="843" height="592" loading="lazy">
-</figure>
+The DJ application is now open! You can find more details on the application.
